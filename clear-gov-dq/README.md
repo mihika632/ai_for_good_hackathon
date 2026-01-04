@@ -51,15 +51,31 @@ This project presents an **AI-powered Data Quality Monitor** built as a **Snowfl
 
 ---
 
-## 🗂️ Dataset Schema (Sample)
 
-```sql
-JOB_LISTINGS (
-  JOB_ID STRING,
-  JOB_TITLE STRING,
-  DEPARTMENT STRING,
-  LOCATION STRING,
-  SALARY NUMBER,
-  POSTED_DATE DATE,
-  LAST_UPDATED TIMESTAMP
-)
+### 🚀 Running the Application (Inside Snowflake)
+
+1. Log in to **Snowflake UI**
+2. Create a database and schema (if not already present)
+3. Run the SQL script from `sql/sample_data.sql` in a Snowflake Worksheet
+4. Navigate to **Streamlit → Create App**
+5. Paste the code from `streamlit_app/app.py`
+6. Select the appropriate:
+   - Warehouse  
+   - Database  
+   - Schema
+7. Click **Run**
+
+The application will execute securely inside Snowflake.
+
+---
+
+### 🧠 About AI Explainability
+
+The application is **Cortex-ready** and attempts to generate AI-based explanations using Snowflake Cortex.
+
+If AI inference is unavailable due to regional constraints, the system **automatically falls back to rule-based natural language insights**, ensuring uninterrupted functionality and explainability.
+
+No configuration changes are required to switch between modes.
+
+---
+
