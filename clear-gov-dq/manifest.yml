@@ -1,0 +1,4 @@
+name: clear_gov_dq
+version: 1.0
+runtime: python
+entrypoint: app/streamlit_app.py
